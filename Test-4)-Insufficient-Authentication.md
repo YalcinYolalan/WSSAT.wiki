@@ -11,3 +11,11 @@ http://www.wstestauth.com/Authentication.asmx?WSDL|wsuser|Wspass123
 
 **Attack Payload**	Methods are called with default parameter values.
 
+**Indications of Vulnerability**	
+
+    Web server returned: Http status code is 200 (i.e. OK - The request has succeeded).
+
+    Http status code is not equals to 401 (i.e. Unauthenticated/Authentication is required).
+
+
+

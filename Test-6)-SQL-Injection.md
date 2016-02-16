@@ -51,3 +51,5 @@ This method gets username from database for the given id and return it. It does 
     Web server returned: Http status code is 200 (i.e. OK - The request has succeeded).
     Attack payload causes getting directly database exception. This behaviour indicates that error based SQL      Injection vulnerability’s probability is high.
 
+
+* To test Sqli.asmx you could use _Sqli-test-table-creation-script.sql_ (under WSSAT/WebService2Test/ directory)

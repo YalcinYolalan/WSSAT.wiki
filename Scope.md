@@ -35,5 +35,7 @@ WSSAT checks the following vulnerabilities by dynamic tests:
 
 •	Verbose SOAP Fault Message
 
+•	Could not establish trust relationship for the SSL/TLS secure channel
+
 
 WSSAT provides a **dynamic environment** to add, update or delete vulnerabilities by just editing its vulnerabilities XML files (under the XML directory).

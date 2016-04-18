@@ -6,6 +6,7 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 * Perform their web services security analysis at once
 * See overall security assessment with reports
 * Harden their web services
+
 **WSSAT’s main capabilities include:**
 * Dynamic Testing:
 * * Insecure Communication - SSL Not Used

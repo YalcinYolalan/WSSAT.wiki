@@ -8,30 +8,33 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 * Harden their web services
 
 **WSSAT’s main capabilities include:**
-* Dynamic Testing:
-* * Insecure Communication - SSL Not Used
-* * Unauthenticated Service Method
-* * Error Based SQL Injection
-* * Cross Site Scripting
-* * XML Bomb
-* * External Entity Attack - XXE
-* * XPATH Injection
-* * Verbose SOAP Fault Message
-* Static Analysis:
-* * Weak XML Schema: Unbounded Occurrences
-* * Weak XML Schema: Undefined Namespace
-* * Weak WS-SecurityPolicy: Insecure Transport
-* * Weak WS-SecurityPolicy: Insufficient Supporting Token Protection
-* * Weak WS-SecurityPolicy: Tokens Not Protected
-* Information Leakage:
-* * Server or technology information disclosure
+
+**Dynamic Testing:**
+* Insecure Communication - SSL Not Used
+* Unauthenticated Service Method
+* Error Based SQL Injection
+* Cross Site Scripting
+* XML Bomb
+* External Entity Attack - XXE
+* XPATH Injection
+* Verbose SOAP Fault Message
+
+**Static Analysis:**
+* Weak XML Schema: Unbounded Occurrences
+* Weak XML Schema: Undefined Namespace
+* Weak WS-SecurityPolicy: Insecure Transport
+* Weak WS-SecurityPolicy: Insufficient Supporting Token Protection
+* Weak WS-SecurityPolicy: Tokens Not Protected
+
+**Information Leakage:**
+* Server or technology information disclosure
 
 **WSSAT’s main modules are:**
-* * Parser
-* * Vulnerabilities Loader
-* * Analyzer/Attacker
-* * Logger
-* * Report Generator
+* Parser
+* Vulnerabilities Loader
+* Analyzer/Attacker
+* Logger
+* Report Generator
 
 The main difference of WSSAT is to create a dynamic vulnerability management environment instead of embedding the vulnerabilities into the code.
 

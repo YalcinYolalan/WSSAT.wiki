@@ -19,5 +19,6 @@
 		[UserName] [nvarchar](50) NOT NULL,
 		[Password] [nvarchar](50) NOT NULL,
 		[Name] [nvarchar](50) NOT NULL,
+	Table creation script: https://github.com/YalcinYolalan/WSSAT/blob/master/WebService2Test/Sqli-test-table-creation-script.sql
 	Step 5: Enter database connection information in WSSAT\WebService2Test\Web.config and WSSAT\WSAPI2Test\Web.config
 	Step 6: Test it http://[your_site_name_1]/Sqli.asmx?WSDL and http://[your_site_name_2]/api/xss?txt=<script>alert(1)</script>

@@ -28,7 +28,7 @@ File Selection Screen:
 "Cars":[ $string$, $string$, $string$ ]
 }
 * **Content Type:** Select HTTP request content type from dropdown (_application/json, multipart/form-data, ... _).
-* **Basic Authentication:**
+* **Basic Authentication:** Enter basic authentication username and password if exist.
 
 ## 3) Reporting
 

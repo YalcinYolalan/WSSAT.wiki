@@ -9,7 +9,7 @@ Sample WSDL File:
 
 File Selection Screen:
 
-![First Screen](https://github.com/YalcinYolalan/WSSAT/blob/master/images/FileSelectionScreen.png?raw=true)
+![WSSAT - First Screen](https://github.com/YalcinYolalan/WSSAT/blob/master/images/FileSelectionScreen.png?raw=true)
 
 •	User clicks the “**Scan SOAP Service(s)**” button to starts the scan process. By default, both static, dynamic and information disclosure scan check boxes are selected but user could change selection according to his/her preference. If “**Debug**” check box is selected, all requests and responses are logged into Logs folder. Find log and exception files under "_Working Dir.\Last Created Folder (i.e. 20180327170503)\Logs_" directory.
 
@@ -17,7 +17,18 @@ File Selection Screen:
 
 •	User clicks the “**Scan REST Service**” button to enter REST API information from the screen below:
 
+![WSSAT - Rest API Scan](https://github.com/YalcinYolalan/WSSAT/blob/master/images/RESTAPIScreen.png)
 
+* **URL:** Enter API url. Replace parameters with _$int$, $string$, $double$, $decimal$, $bool$_ that you want to attack. **Ex:** http://www.wstestapi.com/$int$/test/$string$/?param=$double$&&param2=$bool$
+* **Method:** Select HTTP request method from dropdown (_GET, POST, PUT, DELETE_).
+* **Post Data:** Enter Post Data if exists. **Ex:** {
+"Id":$int$,
+"Name":$string$,
+"Age":$int$,
+"Cars":[ $string$, $string$, $string$ ]
+}
+* **Content Type:** Select HTTP request content type from dropdown (_application/json, multipart/form-data, ... _).
+* **Basic Authentication:**
 
 ## 3) Reporting
 
@@ -26,4 +37,4 @@ File Selection Screen:
 
 Sample Report:
 
-![Sample Report](https://github.com/YalcinYolalan/WSSAT/blob/master/images/ReportScreen.png?raw=true)
+![WSSAT - Sample Report](https://github.com/YalcinYolalan/WSSAT/blob/master/images/ReportScreen.png?raw=true)

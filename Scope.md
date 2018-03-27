@@ -33,9 +33,20 @@ WSSAT checks the following vulnerabilities by dynamic tests:
 
 •	XPATH Injection
 
+•	HTTP OPTIONS Method
+
+•	Cross Site Tracing (XST)
+
+•	Missing X-XSS-Protection Header
+
 •	Verbose SOAP Fault Message
 
 •	Could not establish trust relationship for the SSL/TLS secure channel
+
+**3. INFORMATION LEAKAGE**
+
+•	Server or technology information disclosure
+
 
 
 WSSAT provides a **dynamic environment** to add, update or delete vulnerabilities by just editing its vulnerabilities XML files (under the XML directory).

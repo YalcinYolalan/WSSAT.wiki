@@ -1,9 +1,9 @@
 Default Parameters are: 
 
-        public static string IntDefaultVal = "0";
+        public static string IntDefaultVal = "1";
         public static string StringDefaultVal = "A";
-        public static string DoubleDefaultVal = "0";
-        public static string DecimalDefaultVal = "0";
+        public static string DoubleDefaultVal = "1";
+        public static string DecimalDefaultVal = "1";
         public static string BooleanDefaultVal = "true";
 
 

@@ -13,6 +13,12 @@ File Selection Screen:
 
 •	User clicks the “**Scan SOAP Service(s)**” button to starts the scan process. By default, both static, dynamic and information disclosure scan check boxes are selected but user could change selection according to his/her preference. If “**Debug**” check box is selected, all requests and responses are logged into Logs folder. Find log and exception files under "_Working Dir.\Last Created Folder (i.e. 20180327170503 - "yyyyMMddHHmmss" format)\Logs_" directory.
 
+Custom SOAP Tag(s) Entry Screen:
+
+![WSSAT - SOAP Tag Entry](https://github.com/YalcinYolalan/WSSAT/blob/master/images/CustomSOAPTagsScreen.png?raw=true)
+
+•	Custom SOAP Header tags such as session token can be added from this screen. These tags will be included to each SOAP request.
+
 ## 2) Scanning REST API
 
 •	User clicks the “**Scan REST Service**” button to enter REST API information from the screen below:

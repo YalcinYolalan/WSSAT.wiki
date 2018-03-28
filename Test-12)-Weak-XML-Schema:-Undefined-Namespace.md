@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Static
 
-**Test Web Service URI**	http://www.wstest.com/NamespaceAny.wsdl
+**Test Web Service URI**	http://[yourhostName]/NamespaceAny.wsdl
 
 **Vulnerable Code Block**	
 The following line specifies a namespace of ##any in the <any> element:

@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Dynamic
 
-**Test Web Service URI**	http://www.wstest.com/Sqli.asmx?WSDL
+**Test Web Service URI**	http://[yourhostName]/Sqli.asmx?WSDL
 
 **Vulnerable Code Block**	
 This method gets username from database for the given id and return it. It does not validate/sanitize the id parameter:

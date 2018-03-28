@@ -32,7 +32,8 @@ Custom SOAP Tag(s) Entry Screen:
 "Name":$string$,
 "Age":$int$,
 "Cars":[ $string$, $string$, $string$ ]
-} (Note that all parameter values must be replaced with _$int$, $string$, $double$, $decimal$, $bool$_).
+} 
+(**Note that** all parameter values must be replaced with _$int$, $string$, $double$, $decimal$, $bool$_).
 * **Content Type:** Select HTTP request content type from dropdown (_application/json, multipart/form-data, ... _).
 * **Basic Authentication:** Enter basic authentication username and password if exist.
 

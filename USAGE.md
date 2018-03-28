@@ -11,7 +11,7 @@ File Selection Screen:
 
 ![WSSAT - First Screen](https://github.com/YalcinYolalan/WSSAT/blob/master/images/FileSelectionScreen.png?raw=true)
 
-•	User clicks the “**Scan SOAP Service(s)**” button to starts the scan process. By default, both static, dynamic and information disclosure scan check boxes are selected but user could change selection according to his/her preference. If “**Debug**” check box is selected, all requests and responses are logged into Logs folder. Find log and exception files under "_Working Dir.\Last Created Folder (i.e. 20180327170503 - "yyyyMMddHHmmss" format)\Logs_" directory.
+•	User clicks the “**Scan SOAP Service(s)**” button to starts the scan process. By default, both static, dynamic and information disclosure scan check boxes are selected but user could change selection according to his/her preference.
 
 Custom SOAP Tag(s) Entry Screen:
 
@@ -37,13 +37,15 @@ Custom SOAP Tag(s) Entry Screen:
 * **Content Type:** Select HTTP request content type from dropdown (_application/json, multipart/form-data, ... _).
 * **Basic Authentication:** Enter basic authentication username and password if exist.
 
-## 3) Reporting
+## 3) Reporting & Logging
 
 •	When the scan finished, HTML report is generated and automatically launched on browser. If “**Create XML Report**” check box is selected, an XML report is generated as well. Find HTML and XML report files under "_Working Dir.\Last Created Folder (i.e. 20180327170503 - "yyyyMMddHHmmss" format)\Report_" directory.
 
 •	You can modify HTML report format by editing "_Working Dir.\ReportTemplates\HTMLReportTemplate.html_" file.
 
-Sample Report:
+•	If “**Debug**” check box is selected on WSSAT main screen, all requests and responses are logged into Logs folder. Find log and exception files under "_Working Dir.\Last Created Folder (i.e. 20180327170503 - "yyyyMMddHHmmss" format)\Logs_" directory.
+
+Report Sample:
 
 ![WSSAT - Sample Report](https://github.com/YalcinYolalan/WSSAT/blob/master/images/ReportScreen.png?raw=true)
 

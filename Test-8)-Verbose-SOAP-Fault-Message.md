@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Dynamic
 
-**Test Web Service URI**	http://www.wstest.com/SOAPFault.asmx?WSDL
+**Test Web Service URI**	http://[yourhostName]/SOAPFault.asmx?WSDL
 
 Vulnerable Code Block	
 This method throws SoapException.

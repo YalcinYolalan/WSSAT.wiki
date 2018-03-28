@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Static
 
-**Test Web Service URI**	http://www.wstest.com/InsufficientSupportingTokenProtection.wsdl
+**Test Web Service URI**	http://[yourhostName]/InsufficientSupportingTokenProtection.wsdl
 
 **Vulnerable Code Block**	
 The following WS-SecurityPolicy entry allows UsernameTokens to be sent in SOAP messages without a signature or encryption:

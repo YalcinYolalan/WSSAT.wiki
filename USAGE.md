@@ -53,7 +53,7 @@ Report Sample:
 
 •	You can add, update or delete vulnerabilities by just editing XML files located under _"WSSAT\WSSAT\XML\"_ directory.
 
-## 4) Customizing Request Headers
+## 5) Customizing Request Headers
 
 •	User clicks the “Scan->Add Custom Request Header” menu item to customize User-Agent and enter optional custom request header item such as Cookie value from the screen below:
 

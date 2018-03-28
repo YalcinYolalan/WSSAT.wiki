@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	 Dynamic
 
-**Test Web Service URI** http://www.wstest.com/XMLBomb.asmx?WSDL
+**Test Web Service URI** http://[yourhostName]/XMLBomb.asmx?WSDL
 
 **Vulnerable Code Block**
 This method processes dtd/xsd and does not validate the input xml string:

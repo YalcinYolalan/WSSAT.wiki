@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Static
 
-**Test Web Service URI**	http://www.wstest.com/WeakXMLTest.asmx?WSDL
+**Test Web Service URI**	http://[yourhostName]/WeakXMLTest.asmx?WSDL
 
 **Vulnerable Code Block**	
 The following lines set maxOccurs attribute value to unbounded. This can lead to resource exhaustion and ultimately a denial of service.

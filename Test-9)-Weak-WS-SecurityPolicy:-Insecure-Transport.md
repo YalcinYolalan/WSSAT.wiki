@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Static
 
-**Test Web Service URI**	http://www.wstest.com/InsecureTransport.wsdl
+**Test Web Service URI**	http://[yourhostName]/InsecureTransport.wsdl
 
 **Vulnerable Code Block**	
 Http token is used instead of Https token in the following line:

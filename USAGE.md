@@ -55,7 +55,7 @@ Report Sample:
 
 ## 5) Customizing Request Headers
 
-•	User clicks the “Scan->Add Custom Request Header” menu item to customize User-Agent and enter optional custom request header item such as Cookie value from the screen below:
+•	User clicks the “_Scan->Add Custom Request Header_” menu item to customize User-Agent and enter optional custom request header item such as Cookie value from the screen below:
 
 ![WSSAT - Add Custom Request Header](https://github.com/YalcinYolalan/WSSAT/blob/master/images/CustomReqHeaderScreen.png?raw=true)
 

@@ -1,4 +1,4 @@
-Welcome to the WSSAT wiki!
+# WSSAT - Web Service Security Assessment Tool
 
 WSSAT is an open source web service security scanning tool which provides a dynamic environment to add, update or delete vulnerabilities by just editing its configuration files. This tool accepts WSDL address list as input file and performs both static and dynamic tests against the security vulnerabilities. It also makes information disclosure controls.
 
@@ -7,7 +7,10 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 * See overall security assessment with reports
 * Harden their web services
 
-**WSSAT’s main capabilities include:**
+# WSSAT 2.0
+**REST API** scanning support was added with same dynamic environment philosophy as SOAP services. [ChangeLog](https://github.com/YalcinYolalan/WSSAT/blob/master/CHANGELOG.md)
+
+## WSSAT’s main capabilities
 
 **Dynamic Testing:**
 * Insecure Communication - SSL Not Used
@@ -17,6 +20,9 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 * XML Bomb
 * External Entity Attack - XXE
 * XPATH Injection
+* HTTP OPTIONS Method
+* Cross Site Tracing (XST)
+* Missing X-XSS-Protection Header
 * Verbose SOAP Fault Message
 
 **Static Analysis:**
@@ -36,7 +42,11 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 * Logger
 * Report Generator
 
+**Installation & Usage**
+* [Installation](https://github.com/YalcinYolalan/WSSAT/wiki/Installation)
+* [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/USAGE)
+
 The main difference of WSSAT is to create a dynamic vulnerability management environment instead of embedding the vulnerabilities into the code.
 
 
-_This project has been developed as Term Project at Middle East Technical University (METU), Software Management master program._
+_This project has been started as Term Project at Middle East Technical University (METU), Software Management master program._

@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Dynamic
 
-**Test Web Service URI**	http://www.wstest.com/XPATH.asmx?WSDL
+**Test Web Service URI**	http://[yourhostName]/XPATH.asmx?WSDL
 
 **Vulnerable Code Block**	
 his method takes username and password as parameters and makes authentication check using XML file containing user accounts. It does not validate/sanitize both the username and password parameters.

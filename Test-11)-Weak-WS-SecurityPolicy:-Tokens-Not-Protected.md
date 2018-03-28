@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Static
 
-**Test Web Service URI**	http://www.wstest.com/TokensNotProtected.wsdl
+**Test Web Service URI**	http://[yourhostName]/TokensNotProtected.wsdl
 
 **Vulnerable Code Block**	
 The following WS-SecurityPolicy entry omits the _<ProtectTokens>_ tag:

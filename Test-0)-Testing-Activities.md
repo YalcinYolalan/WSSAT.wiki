@@ -1,6 +1,6 @@
 # Testing Activities
 
-This section summarizes testing activities and test web services during the test phase of WSSAT. Test web services have been developed for testing activities. These services can be found under _WSSAT/WebService2Test/_ directory.
+This section summarizes testing activities and test web services during the test phase of WSSAT. Test web services have been developed for testing activities. These services can be found under _WSSAT/WebService2Test/_ and _WSSAT/WSAPI2Test/_ directories.
 
 [1) XML Bombs Test](https://github.com/YalcinYolalan/WSSAT/wiki/Test-1%29-XML-Bombs)
 

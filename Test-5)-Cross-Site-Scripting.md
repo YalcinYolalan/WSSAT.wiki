@@ -2,7 +2,7 @@
 
 **Vulnerability Type**	Dynamic
 
-**Test Web Service URI**	http://www.wstest.com/XSS.asmx?WSDL
+**Test Web Service URI**	http://[yourhostName]/XSS.asmx?WSDL
 
 **Vulnerable Code Block**	
 This method displays message on browser and does not validate the input string:

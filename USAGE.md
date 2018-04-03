@@ -25,15 +25,16 @@ Custom SOAP Tag(s) Entry Screen:
 
 ![WSSAT - Rest API Scan](https://github.com/YalcinYolalan/WSSAT/blob/master/images/RESTAPIScreen.png)
 
-* **URL:** Enter API url. Replace parameter values with _$int$, $string$, $double$, $decimal$, $bool$_ that you want to attack. **Ex:** http://[yourhostname]/$int$/test/$string$/?param=$double$&&param2=$bool$
+* **URL:** Enter API url. Replace parameter values with _$int$, $string$, $double$, $decimal$, $bool$_ that you want to attack. <br/>**Ex:** http://[yourhostname]/$int$/test/$string$/?param=$double$&&param2=$bool$
 * **Method:** Select HTTP request method from dropdown (_GET, POST, PUT, DELETE_).
-* **Post Data:** Enter Post Data if exists. **Ex:** {
-"Id":$int$,
-"Name":$string$,
-"Age":$int$,
-"Cars":[ $string$, $string$, $string$ ]
-} 
-(**Note that** all parameter values must be replaced with _$int$, $string$, $double$, $decimal$, $bool$_).
+* **Post Data:** Enter Post Data if exists. <br/>**Ex:**<br/> {
+"Id":$int$,<br/>
+"Name":$string$,<br/>
+"Age":$int$,<br/>
+"Cars":[ $string$, $string$, $string$ ]<br/>
+} <br/>
+**Note that** all parameter values must be replaced with _$int$, $string$, $double$, $decimal$, $bool$_.
+* **Try To Format JSON Post Data:** Click this button to replace parameter values with _$int$, $string$, $double$, $decimal$, $bool$_. <br/> **Ex:** This JSON string <br/>{ <br/>"Id":123, <br/>"Name":"John", <br/>"Age":35, <br/>"Cars":[ "Ford", "Toyota", "Fiat" ] <br/>} <br/>will be automatically formatted to:<br/>{ <br/>"Id":$int$, <br/>"Name":$string$, <br/>"Age":$int$, <br/>"Cars":[ $string$, $string$, $string$ ] <br/>}
 * **Content Type:** Select HTTP request content type from dropdown (_application/json, multipart/form-data, ..._).
 * **Basic Authentication:** Enter basic authentication username and password if exist.
 

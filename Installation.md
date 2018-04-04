@@ -1,9 +1,10 @@
 # WSSAT Development Environment 
-	C# (Microsoft Visual Studio Community Edition 2015 / Update 3)
+	C#	
+	Microsoft Visual Studio Community Edition 2015 / Update 3
 
 # Requirements
 	Windows OS (7 or later)
-	.Net Framework 4.7
+	.Net Framework 4.7 (https://www.microsoft.com/en-us/download/details.aspx?id=55170)
 
 # WSSAT Installation
 	Step 1: Download the WSSAT folder and copy/extract it to your Windows computer

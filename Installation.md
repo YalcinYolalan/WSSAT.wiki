@@ -1,6 +1,6 @@
 # WSSAT Development Environment 
 	C#	
-	Microsoft Visual Studio Community Edition 2015 / Update 3
+	Microsoft Visual Studio Community Edition 2017 (https://www.visualstudio.com/downloads/)
 
 # Requirements
 	Windows OS (7 or later)

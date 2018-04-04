@@ -1,7 +1,7 @@
 **USAGE OF WSSAT**
 ## 1) Scanning SOAP Web Service(s)
 
-•	Click the “**Select WSDL List File**” button and select the WSDL list file. WSDL list file contains WSDL urls and basic authentication username and password separated with "|" symbol. "#" symbol indicates comment out the line.
+•	Click the “**Select WSDL List File**” button and select the WSDL list file. WSDL list file contains WSDL urls and basic authentication username and password separated with "|" symbol. <br/>"#" symbol indicates comment out the line.
 
 Sample WSDL File:
 

@@ -3,7 +3,7 @@
 * [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/USAGE)
 * [Default Parameter Values](https://github.com/YalcinYolalan/WSSAT/wiki/Default-Parameter-Values)
 * [Scope](https://github.com/YalcinYolalan/WSSAT/wiki/Scope)
-* [Donation](https://github.com/YalcinYolalan/WSSAT/wiki/Donation)
+* [**Donation**](https://github.com/YalcinYolalan/WSSAT/wiki/Donation)
 * [Testing Activities](https://github.com/YalcinYolalan/WSSAT/wiki/Test-0%29-Testing-Activities)
   * [XML Bombs](https://github.com/YalcinYolalan/WSSAT/wiki/Test-1%29-XML-Bombs)
   * [External Entity Attacks](https://github.com/YalcinYolalan/WSSAT/wiki/Test-2%29-External-Entity-Attacks)

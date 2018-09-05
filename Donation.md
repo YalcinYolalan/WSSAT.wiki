@@ -1,6 +1,7 @@
 # Donation:
 
-WSSAT is an open source project and your donation will make it better:
+WSSAT is an open source project and your donation will make it better.<br>
+_Please send me an e-mail after your donation and thank you for your support._
 
 ```
 Bitcoin (BTC): 19qsms2YnaN6CY7tFsWpqwAtQyV7QFhGs4

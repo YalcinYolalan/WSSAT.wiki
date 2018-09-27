@@ -44,7 +44,7 @@ WSSAT is an open source web service security scanning tool which provides a dyna
 
 **Installation & Usage**
 * [Installation](https://github.com/YalcinYolalan/WSSAT/wiki/Installation)
-* [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/USAGE)
+* [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/Usage)
 
 The main difference of WSSAT is to create a dynamic vulnerability management environment instead of embedding the vulnerabilities into the code.
 

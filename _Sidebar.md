@@ -1,6 +1,6 @@
 * [Home](https://github.com/YalcinYolalan/WSSAT/wiki)
 * [Installation](https://github.com/YalcinYolalan/WSSAT/wiki/Installation)
-* [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/USAGE)
+* [Usage](https://github.com/YalcinYolalan/WSSAT/wiki/Usage)
 * [Default Parameter Values](https://github.com/YalcinYolalan/WSSAT/wiki/Default-Parameter-Values)
 * [Scope](https://github.com/YalcinYolalan/WSSAT/wiki/Scope)
 * [**Donation**](https://github.com/YalcinYolalan/WSSAT/wiki/Donation)
